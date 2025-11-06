@@ -1,0 +1,11 @@
+body {
+  background-color: cornsilk;
+}
+
+#todoList li {
+  font-size: 25px;
+}
+
+#todoList li i {
+  cursor: pointer;
+}
